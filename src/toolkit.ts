@@ -60,3 +60,7 @@ export class DivisionTool extends StructuredTool<MathToolParams> {
     return 'a: number, b: number'
   }
 }
+
+export function helper_evbv<T>(x: T): T {
+  return x;
+}
