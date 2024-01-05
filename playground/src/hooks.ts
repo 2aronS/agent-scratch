@@ -12,5 +12,5 @@ export function addApple(name: string) {
 
 export function removeApple(name: string) {
   const idx = apples.value.findIndex(v => v.name === name)
-  apples.value.splice(idx, 1)
+  apples.value.splice(idx, 2)
 }
