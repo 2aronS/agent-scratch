@@ -81,3 +81,5 @@ console.log(agent.getTrace());
 
 MIT
 ```
+
+<!-- small -->
