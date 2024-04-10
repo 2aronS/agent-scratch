@@ -1,3 +1,4 @@
+// note
 import { addApple, removeApple } from './hooks'
 import { StructuredTool } from '@/tool'
 
